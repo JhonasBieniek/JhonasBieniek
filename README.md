@@ -1,21 +1,49 @@
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7B61FF&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;JavaScript+%2F+TypeScript+Specialist;PHP+%26+Python+Enthusiast;Building+Scalable+Solutions" alt="Typing SVG" />
+</p>
+
+### About Me
+
 <img src="https://user-images.githubusercontent.com/59892753/122819440-d97f2e80-d2b0-11eb-87dd-0d6737de5452.png" width="350px" align="right">
 
-I am 21 years old, and have 5 years of coding, i can do whatever you need, i have my bests skills in JS/TS and PHP.
+I am a **Full Stack Developer** with **5 years of experience**, constantly seeking to improve my skills and deliver high-quality code, always focused on security, performance and maintainability.
 
-- 🎓 Focused on learning more.
-- 📌 My mission is simplify.
-- 🍷 I always try to make the better code.
-- ⚒️ You can contact me in Discord: jhonasbieniek or [E-MAIL](jhonasbieniek@gmail.com)
+- **Current focus:** System Architecture and best practices for AI-Assisted Development.
+- **My Mission:** Simplifying the complex.
+- **Available for:** [Freelance Projects / Full-time Opportunities / Open Source Collaborations]
 
-<h3> &nbsp;Skills </h3>
+### Tech Stack & Tools
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-20232A?style=for-the-badge&logo=javascript)
-![TypeScript](https://img.shields.io/badge/typescript-20232A?style=for-the-badge&logo=typescript)
-![Angular](https://img.shields.io/badge/Angular-20232A?style=for-the-badge&logo=angular&logoColor=61DAFB)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-00000F?style=for-the-badge&logo=postgresql&logoColor=white)
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,nodejs,nextjs,react,angular,php,laravel,python,mysql,postgres,git,docker" />
+  </a>
+</p>
+
+---
+
+### You can check my portfolio [here](https://jhonasbieniek.dev).
+
+---
+
+### Let's connect!
+
+Feel free to reach out for partnerships, questions, or just to chat about technology!
+
+<p align="left">
+  <a href="mailto:contact@jhonasbieniek.dev">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://discord.com/users/jhonasbieniek">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/jhonasbieniek/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+<br />
+
+<p align="center">
+  <i>"Always try to make the better code."</i>
+</p>
